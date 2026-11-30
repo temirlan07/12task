@@ -12,33 +12,31 @@
     "preview": "vite preview",
     "electron:build": "npm run build && electron-builder --win nsis"
   },
-  "build": {
-    "appId": "kg.inai.temirlan.webrtcmeet",
-    "productName": "Temirlan Meet",
-    "directories": {
-      "output": "release"
-    },
-    "files": [
-      "dist/**/*",
-      "electron/**/*"
-    ],
-    "win": {
-      "target": [
-        {
-          "target": "nsis",
-          "arch": [
-            "x64"
-          ]
-        }
-      ]
-    },
-    "nsis": {
-      "oneClick": false,
-      "allowToChangeInstallationDirectory": true,
-      "createDesktopShortcut": true,
-      "createStartMenuShortcut": true
-    }
+"build": {
+  "appId": "com.temirlan.meet",
+  "productName": "Temirlan Meet",
+  "directories": {
+    "output": "release"
   },
+  "files": [
+    "dist/**/*",
+    "electron/**/*"
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": [
+          "x64"
+        ]
+      }
+    ]
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true
+  }
+},
   "dependencies": {
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
